@@ -86,7 +86,7 @@
 
         - mission_name: "浴火钢心"
           show_in_power_plan: true
-          display_name: "盗贼公园塔利亚 生命的翁瓦克"
+          display_name: "盗贼公国塔利亚 生命的翁瓦克"
           power: 40
 
         - mission_name: "坚城不倒"
@@ -568,7 +568,7 @@
 
         - mission_name: "迷识之径"
           show_in_power_plan: true
-          display_name: "重盾苦旅的司铎 识海迷坠的学者"
+          display_name: "重循苦旅的司铎 识海迷坠的学者"
           region_name: "幽囚狱"
           power: 40
 
@@ -580,7 +580,7 @@
 
         - mission_name: "梦潜之径"
           show_in_power_plan: true
-          display_name: "死水深潜的先驱 机芯戏梦的钟表匠"
+          display_name: "死水深潜的先驱 机心戏梦的钟表匠"
           region_name: "「白日梦」酒店-梦境"
           power: 40
 
@@ -604,7 +604,7 @@
 
         - mission_name: "圣颂之径"
           show_in_power_plan: true
-          display_name: "净庭宗教的圣骑士 激奏雷电的乐队"
+          display_name: "净庭教宗的圣骑士 激奏雷电的乐队"
           region_name: "流云渡"
           power: 40
 
